@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/marketing/hero.png" alt="เลขา AI — รายงานการประชุมจบใน LINE เดียว" width="100%">
+  <img src="assets/marketing/hero-2.png" alt="เลขา AI — รายงานการประชุมจบใน LINE เดียว" width="100%">
 </p>
 
 <h1 align="center">เลขา AI</h1>
@@ -43,7 +43,7 @@
 
 ### 1. เริ่มต้นด้วยการสร้างโรงเรียน
 
-<p align="center"><img src="screenshots/01-start.png" alt="หน้าเริ่มต้นสร้างโรงเรียน" width="320"></p>
+<p align="center"><img src="screenshots/01-start.png?v=2" alt="หน้าเริ่มต้นสร้างโรงเรียน" width="320"></p>
 
 **เปิดแอปครั้งแรกก็เริ่มได้ทันที**
 
@@ -53,7 +53,7 @@
 
 ### 2. หน้าแรกและรายการประชุม
 
-<p align="center"><img src="screenshots/02-home.png" alt="หน้าแรกของเลขา AI" width="320"></p>
+<p align="center"><img src="screenshots/02-home.png?v=2" alt="หน้าแรกของเลขา AI" width="320"></p>
 
 **ทุกอย่างสำคัญอยู่ในหน้าเดียว**
 
@@ -63,7 +63,7 @@
 
 ### 3. สร้างทะเบียนบุคลากร
 
-<p align="center"><img src="screenshots/03-roster.png" alt="หน้าทะเบียนบุคลากร" width="320"></p>
+<p align="center"><img src="screenshots/03-roster.png?v=2" alt="หน้าทะเบียนบุคลากร" width="320"></p>
 
 **อ้างอิงชื่อและตำแหน่งจากทะเบียนบุคลากร**
 
@@ -73,7 +73,7 @@
 
 ### 4. กรอกรายละเอียดการประชุม
 
-<p align="center"><img src="screenshots/04-new-meeting.png" alt="หน้าสร้างรายงานการประชุม" width="320"></p>
+<p align="center"><img src="screenshots/04-new-meeting.png?v=2" alt="หน้าสร้างรายงานการประชุม" width="320"></p>
 
 **หัวเรื่อง ครั้งที่ วันที่ และสถานที่ ครบในฟอร์มเดียว**
 
@@ -83,7 +83,7 @@
 
 ### 5. เลือกผู้เข้าประชุมและแหล่งข้อมูล
 
-<p align="center"><img src="screenshots/05-attendees.png" alt="หน้าเลือกผู้เข้าประชุมและอัปโหลดไฟล์เสียง" width="320"></p>
+<p align="center"><img src="screenshots/05-attendees.png?v=2" alt="หน้าเลือกผู้เข้าประชุมและอัปโหลดไฟล์เสียง" width="320"></p>
 
 **เลือกผู้มาและไม่มา พร้อมแนบไฟล์เสียงหรือข้อความ**
 
@@ -93,7 +93,7 @@
 
 ### 6. ติดตามสถานะการประมวลผล
 
-<p align="center"><img src="screenshots/06-progress.png" alt="หน้าสถานะกำลังประมวลผล" width="320"></p>
+<p align="center"><img src="screenshots/06-progress.png?v=2" alt="หน้าสถานะกำลังประมวลผล" width="320"></p>
 
 **รู้ทุกขั้นตอนว่าระบบทำอะไรอยู่**
 
@@ -107,7 +107,7 @@
 
 ### 7. รายงานพร้อมตรวจ
 
-<p align="center"><img src="screenshots/07-report.png" alt="หน้ารายงานพร้อมดาวน์โหลด Word และ PDF" width="320"></p>
+<p align="center"><img src="screenshots/07-report.png?v=2" alt="หน้ารายงานพร้อมดาวน์โหลด Word และ PDF" width="320"></p>
 
 **รายงานทางการพร้อมดาวน์โหลด Word และ PDF**
 
@@ -117,7 +117,7 @@
 
 ### 8. ตรวจเนื้อหารายงานทีละระเบียบวาระ
 
-<p align="center"><img src="screenshots/08-report-agenda.png" alt="หน้าเนื้อหารายงานและมติที่ประชุม" width="320"></p>
+<p align="center"><img src="screenshots/08-report-agenda.png?v=2" alt="หน้าเนื้อหารายงานและมติที่ประชุม" width="320"></p>
 
 **อ่านง่าย แยกระเบียบวาระและมติชัดเจน**
 
@@ -127,7 +127,7 @@
 
 ### 9. แก้ไขแล้วสร้างเอกสารใหม่โดยไม่เสียค่า AI ซ้ำ
 
-<p align="center"><img src="screenshots/09-edit-report.png" alt="หน้าแก้ไขหัวเรื่องรายงาน" width="320"></p>
+<p align="center"><img src="screenshots/09-edit-report.png?v=2" alt="หน้าแก้ไขหัวเรื่องรายงาน" width="320"></p>
 
 **ตรวจแก้ได้ตามต้องการ**
 
@@ -137,7 +137,7 @@
 
 ### 10. ดูประวัติและเปิดรายงานย้อนหลัง
 
-<p align="center"><img src="screenshots/10-history.png" alt="หน้าประวัติการประชุม" width="320"></p>
+<p align="center"><img src="screenshots/10-history.png?v=2" alt="หน้าประวัติการประชุม" width="320"></p>
 
 **รายงานทุกฉบับอยู่ในที่เดียว**
 

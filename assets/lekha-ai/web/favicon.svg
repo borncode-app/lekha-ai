@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080"><title>เลขา AI</title><defs>
+<linearGradient id="pen" x2=".28" y2="1"><stop stop-color="#568DD4"/><stop offset=".52" stop-color="#3E62B6"/><stop offset="1" stop-color="#283F91"/></linearGradient>
+<linearGradient id="type" x1="0" y1="1" x2=".15" y2="0"><stop stop-color="#294784"/><stop offset="1" stop-color="#182D65"/></linearGradient>
+<linearGradient id="ai" x1="0" y1="1" x2=".15" y2="0"><stop stop-color="#4874BD"/><stop offset="1" stop-color="#2D4799"/></linearGradient>
+<linearGradient id="fold" x2=".85" y2="1"><stop stop-color="#A9D9FF"/><stop offset="1" stop-color="#5294D9"/></linearGradient>
+<linearGradient id="paper" x2="1" y2=".6"><stop stop-color="#F9FCFF"/><stop offset="1" stop-color="#DEEBFA"/></linearGradient>
+<linearGradient id="night" x2=".9" y2=".6"><stop stop-color="#4067BA"/><stop offset="1" stop-color="#263C89"/></linearGradient></defs><rect x="0" y="0" width="1080" height="1080" rx="230" fill="url(#paper)"/><g transform="translate(126 116) scale(1.68)"><path fill="url(#pen)" fill-rule="evenodd" d="M36 173C43 80 125 29 229 29H302V99C302 143 327 168 371 168H452V457Q452 466 443 466H350V298C350 254 308 231 248 231C190 231 152 253 152 294C163 290 175 288 188 288C247 288 284 324 284 379C284 433 241 472 173 472C100 472 54 432 54 363V310C54 218 129 164 234 164C284 164 325 184 350 214V184C309 179 281 152 273 112H229C178 112 146 132 137 173Z M171 345A35 35 0 1 0 171 415A35 35 0 1 0 171 345Z"/>
+    <path fill="url(#fold)" d="M324 30L452 146H374Q324 146 324 96Z"/></g></svg>

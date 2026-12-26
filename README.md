@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/marketing/hero.png" alt="เลขา AI — รายงานการประชุมเสร็จไว ใน LINE เดียว" width="100%">
+  <img src="assets/marketing/hero.png" alt="เลขา AI — รายงานการประชุมจบใน LINE เดียว" width="100%">
 </p>
 
 <h1 align="center">เลขา AI</h1>
